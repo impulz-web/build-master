@@ -1,0 +1,6 @@
+{
+  "name": "BuildMaster Construction",
+  "description": "Premium landing page for BuildMaster Construction, featuring active project dashboards, safety statistics, and construction estimation utilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
