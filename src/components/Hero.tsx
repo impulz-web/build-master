@@ -114,141 +114,150 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Right Layered Showcase Column */}
+          {/* Right Layered Showcase Column: Premium Buildings Collage with Telemetry HUD overlays */}
           <div className="lg:col-span-5 relative">
-            <div className="relative w-full aspect-square max-w-[480px] mx-auto lg:max-w-none bg-slate-950 text-white rounded-none border-2 border-slate-800 p-6 flex flex-col justify-between overflow-hidden shadow-2xl">
-              {/* Back ambient grid illustration */}
-              <div className="absolute inset-0 opacity-10 pointer-events-none">
-                <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-                  <pattern id="hud-grid" width="20" height="20" patternUnits="userSpaceOnUse">
-                    <path d="M 20 0 L 0 0 0 20" fill="none" stroke="currentColor" strokeWidth="0.5" />
-                  </pattern>
-                  <rect width="100%" height="100%" fill="url(#hud-grid)" />
-                </svg>
-              </div>
-
-              {/* Header inside the display mockup */}
-              <div className="flex items-center justify-between border-b border-slate-800 pb-4 relative z-10">
-                <div className="flex items-center gap-2">
-                  <span className="flex h-2 w-2 rounded-none bg-brand-yellow animate-pulse" />
-                  <span className="font-mono text-[9px] uppercase text-gray-300 tracking-widest font-bold">
-                    ACTIVE PROJECT TRACKER HUD
-                  </span>
-                </div>
-                <div className="px-2 py-0.5 border border-brand-yellow bg-brand-yellow/10 text-brand-yellow font-mono text-[8px] uppercase font-bold">
-                  LIVE TELEMETRY
-                </div>
-              </div>
-
-              {/* Outer Wireframe Blueprint style placeholder graphic */}
-              <div className="my-4 flex-grow flex flex-col justify-center relative z-10 gap-4">
+            <div className="relative grid grid-cols-12 gap-3 max-w-[480px] mx-auto lg:max-w-none">
+              
+              {/* 1. Main Skyscraper Block (Commercial Division) */}
+              <div className="col-span-8 relative aspect-[4/5] bg-slate-900 border-2 border-slate-800 overflow-hidden group shadow-xl">
+                <img
+                  src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80"
+                  alt="Vanguard Corporate Headquarters Commercial Tower"
+                  referrerPolicy="no-referrer"
+                  className="w-full h-full object-cover grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-slate-950/50 pointer-events-none" />
                 
-                {/* 1. Building progress card */}
-                <div className="bg-slate-900 border-l-2 border-brand-yellow rounded-none p-4 hover:border-slate-700 transition-colors">
-                  <div className="flex items-center justify-between mb-2">
-                    <div className="flex items-center gap-2">
-                      <div className="p-1 rounded-none border border-slate-800 text-brand-yellow bg-slate-950">
-                        <Building2 className="w-3.5 h-3.5" />
-                      </div>
-                      <div>
-                        <h4 className="font-display font-black text-xs text-white uppercase tracking-tight">
-                          Horizon Trade Center
-                        </h4>
-                        <p className="font-mono text-[9px] text-gray-400 uppercase tracking-tighter">
-                          Commercial Tower • New York
-                        </p>
-                      </div>
+                {/* Tech Stamps */}
+                <div className="absolute top-2 left-2 px-1.5 py-0.5 bg-slate-950/90 border border-slate-800 text-[8px] font-mono font-bold text-brand-yellow uppercase tracking-widest">
+                  COMM-HQ-09 // WA
+                </div>
+                
+                {/* Hover title */}
+                <div className="absolute bottom-2 left-2 text-left">
+                  <p className="font-mono text-[7px] text-slate-400 uppercase font-bold tracking-wider leading-none">COMMERCIAL DIVISION</p>
+                  <p className="font-display font-black text-xs text-white uppercase tracking-tight mt-0.5">VANGUARD TOWER</p>
+                </div>
+              </div>
+
+              {/* 2. Top-Right Block (Industrial Division) */}
+              <div className="col-span-4 relative aspect-square bg-slate-900 border-2 border-slate-800 overflow-hidden group shadow-lg">
+                <img
+                  src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=400&q=80"
+                  alt="Apex Automotive Giga-Factory Heavy Industrial"
+                  referrerPolicy="no-referrer"
+                  className="w-full h-full object-cover grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent pointer-events-none" />
+                
+                {/* Tech Stamp */}
+                <div className="absolute top-2 left-2 px-1.5 py-0.5 bg-slate-950/90 border border-slate-800 text-[8px] font-mono font-bold text-brand-yellow uppercase tracking-widest">
+                  IND-PLANT-04 // IL
+                </div>
+
+                <div className="absolute bottom-2 left-2 text-left">
+                  <p className="font-mono text-[7px] text-slate-400 uppercase font-bold tracking-wider leading-none">HEAVY CIVIL</p>
+                  <p className="font-display font-black text-[9px] text-white uppercase tracking-tight mt-0.5">GIGA-FACTORY</p>
+                </div>
+              </div>
+
+              {/* 3. Mid-Right Block (Civil Infrastructure Division) */}
+              <div className="col-span-4 relative aspect-[4/5] bg-slate-900 border-2 border-slate-800 overflow-hidden group shadow-lg">
+                <img
+                  src="https://images.unsplash.com/photo-1508847154043-be12a3b4d6c1?auto=format&fit=crop&w=400&q=80"
+                  alt="Monongahela River Bridge Civil Segment"
+                  referrerPolicy="no-referrer"
+                  className="w-full h-full object-cover grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent pointer-events-none" />
+                
+                {/* Tech Stamp */}
+                <div className="absolute top-2 left-2 px-1.5 py-0.5 bg-slate-950/90 border border-slate-800 text-[8px] font-mono font-bold text-brand-yellow uppercase tracking-widest">
+                  CIV-BRID-08 // PA
+                </div>
+
+                <div className="absolute bottom-2 left-2 text-left">
+                  <p className="font-mono text-[7px] text-slate-400 uppercase font-bold tracking-wider leading-none">INFRASTRUCTURE</p>
+                  <p className="font-display font-black text-[9px] text-white uppercase tracking-tight mt-0.5">RIVER BRIDGE</p>
+                </div>
+              </div>
+
+              {/* 4. Bottom Row Block (Residential Development) */}
+              <div className="col-span-8 relative aspect-[16/9] bg-slate-900 border-2 border-slate-800 overflow-hidden group shadow-xl">
+                <img
+                  src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=600&q=80"
+                  alt="Aethera Luxury Residence Tower Residential"
+                  referrerPolicy="no-referrer"
+                  className="w-full h-full object-cover grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent pointer-events-none" />
+                
+                {/* Tech Stamp */}
+                <div className="absolute top-2 left-2 px-1.5 py-0.5 bg-slate-950/90 border border-slate-800 text-[8px] font-mono font-bold text-brand-yellow uppercase tracking-widest">
+                  RES-TOW-22 // FL
+                </div>
+
+                <div className="absolute bottom-2 left-2 text-left">
+                  <p className="font-mono text-[7px] text-slate-400 uppercase font-bold tracking-wider leading-none">RESIDENTIAL</p>
+                  <p className="font-display font-black text-xs text-white uppercase tracking-tight mt-0.5">AETHERA CONDO</p>
+                </div>
+              </div>
+
+              {/* Floating Real-Time HUD Overlay (Overlapping the grid to maintain live interaction) */}
+              <div className="absolute -top-4 -right-4 bg-slate-950/95 border-2 border-brand-yellow p-4 shadow-2xl z-20 w-[240px]">
+                <div className="flex items-center justify-between border-b border-slate-800 pb-2 mb-2">
+                  <div className="flex items-center gap-1.5">
+                    <span className="flex h-1.5 w-1.5 rounded-none bg-brand-yellow animate-pulse" />
+                    <span className="font-mono text-[8px] uppercase text-white tracking-widest font-black">
+                      HUD LIVE METADATA
+                    </span>
+                  </div>
+                  <span className="text-[7px] font-mono bg-brand-yellow text-slate-950 px-1 font-bold">TELEMETRY</span>
+                </div>
+                
+                <div className="flex items-center justify-between">
+                  <div className="text-left flex items-center gap-1.5">
+                    <Building2 className="w-3.5 h-3.5 text-brand-yellow flex-shrink-0" />
+                    <div>
+                      <p className="font-mono text-[7px] text-slate-400 leading-none">ACTIVE CONTRACT</p>
+                      <p className="font-display font-black text-[10px] text-white mt-1">HORIZON TOWER</p>
                     </div>
-                    <span className="font-mono text-xs text-brand-yellow font-bold">
+                  </div>
+                  <div className="text-right">
+                    <span className="font-mono text-[10px] text-brand-yellow font-black">
                       {activeSiteProgress}%
                     </span>
                   </div>
-
-                  <div className="space-y-1">
-                    <div className="w-full bg-slate-850 rounded-none h-1.5 overflow-hidden border border-slate-800">
-                      <div
-                        className="bg-brand-yellow h-full transition-all duration-1000 ease-out"
-                        style={{ width: `${activeSiteProgress}%` }}
-                      />
-                    </div>
-                  </div>
                 </div>
 
-                {/* 2. Safety Metric Card */}
-                <div className="bg-slate-900 border border-slate-800 rounded-none p-4 hover:border-slate-700 transition-colors">
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-2.5">
-                      <div className="w-9 h-9 border border-brand-yellow flex items-center justify-center text-brand-yellow text-xs font-black">
-                        OSHA
-                      </div>
-                      <div>
-                        <span className="font-mono text-[8px] text-gray-400 uppercase tracking-widest block font-bold">
-                          SAFETY COMPLIANCE RECORD
-                        </span>
-                        <h4 className="font-display font-black text-xs text-white uppercase tracking-tighter mt-0.5">
-                          GOLD STAR: {safeDays} DAYS SAFE
-                        </h4>
-                      </div>
-                    </div>
-                    <div className="text-right">
-                      <span className="font-mono text-xs font-bold text-emerald-400 block">
-                        99.98%
-                      </span>
-                      <span className="font-mono text-[8px] text-gray-500 font-bold uppercase">
-                        RATING
-                      </span>
-                    </div>
-                  </div>
+                <div className="w-full bg-slate-800 rounded-none h-1.5 mt-2.5 overflow-hidden">
+                  <div
+                    className="bg-brand-yellow h-full transition-all duration-1000"
+                    style={{ width: `${activeSiteProgress}%` }}
+                  />
                 </div>
-
-                {/* Grid for small metrics (Completion Stats & Employee Counts) */}
-                <div className="grid grid-cols-2 gap-4">
-                  {/* 3. Project completion statistic */}
-                  <div className="bg-slate-900 border border-slate-800 rounded-none p-4 hover:border-slate-700 transition-colors">
-                    <span className="font-mono text-[8px] text-gray-400 uppercase tracking-wider block font-bold">
-                      DELIVERED LANDMARKS
-                    </span>
-                    <div className="flex items-baseline gap-1 mt-1">
-                      <span className="font-display font-black text-xl text-white">850+</span>
-                      <span className="font-mono text-[9px] text-brand-yellow uppercase font-bold">Projects</span>
-                    </div>
-                    <p className="font-sans text-[9px] text-gray-400 mt-1">
-                      Delivering premium heavy engineering since 2001.
-                    </p>
-                  </div>
-
-                  {/* 4. Team performance metrics */}
-                  <div className="bg-slate-900 border border-slate-800 rounded-none p-4 hover:border-slate-700 transition-colors">
-                    <span className="font-mono text-[8px] text-gray-400 uppercase tracking-wider block font-bold">
-                      ACTIVE WORKFORCE
-                    </span>
-                    <div className="flex items-baseline gap-1 mt-1">
-                      <span className="font-display font-black text-xl text-white">300+</span>
-                      <span className="font-mono text-[9px] text-brand-yellow uppercase font-bold">Engineers</span>
-                    </div>
-                    <div className="flex items-center gap-1 mt-1 text-gray-400 text-[9px]">
-                      <Users className="w-3 h-3 text-brand-yellow" />
-                      <span className="uppercase font-mono text-[8px] font-bold">SE/PE Accredited</span>
-                    </div>
-                  </div>
-                </div>
-
               </div>
 
-              {/* Visual structural frame indicator at the bottom */}
-              <div className="border-t border-slate-800 pt-3 flex items-center justify-between text-[8px] font-mono text-gray-500 relative z-10 font-bold uppercase">
-                <div className="flex items-center gap-1.5">
-                  <Calendar className="w-3.5 h-3.5 text-brand-yellow" />
-                  <span>Update: Continuous real-time stream</span>
+              {/* Floating Safety Compliance Record Badge */}
+              <div className="absolute -bottom-4 -left-4 bg-slate-950/95 border-2 border-slate-850 p-3 shadow-2xl z-20 flex items-center gap-2.5">
+                <div className="w-7 h-7 border border-brand-yellow flex items-center justify-center text-brand-yellow text-[8px] font-black font-mono">
+                  OSHA
                 </div>
+                <div className="text-left flex items-center gap-1.5">
+                  <Users className="w-3.5 h-3.5 text-brand-yellow flex-shrink-0" />
+                  <div>
+                    <p className="font-mono text-[7px] text-slate-400 leading-none font-bold">COMPLIANCE RECORD</p>
+                    <p className="font-display font-black text-[10px] text-white leading-none mt-1">{safeDays} DAYS SAFE</p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Info Ticker */}
+              <div className="col-span-12 flex justify-between items-center text-[8px] font-mono text-slate-500 uppercase tracking-wider mt-2.5 px-1 font-bold">
+                <span className="flex items-center gap-1"><Calendar className="w-3.5 h-3.5 text-brand-yellow" /> REALTIME SYNC</span>
                 <span>LAT: 47.6062° N / LON: 122.3321° W</span>
               </div>
 
-              {/* Diagonal accent wireframe slash lines */}
-              <div className="absolute bottom-0 right-0 w-24 h-24 pointer-events-none opacity-20 overflow-hidden">
-                <div className="w-40 h-2 bg-brand-yellow rotate-45 transform translate-y-12 translate-x-4" />
-                <div className="w-40 h-2 bg-brand-yellow rotate-45 transform translate-y-16 translate-x-8" />
-              </div>
             </div>
           </div>
         </div>
